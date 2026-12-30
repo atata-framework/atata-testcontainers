@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add package references SSH.NET v2026.0.1 and Microsoft.Bcl.Cryptography v10.0.16 to fix vulnerable transient Microsoft.Bcl.Cryptography v10.0.10.
+
 ### Changed
 
 - Upgrade Testcontainers package reference to v4.17.0.
