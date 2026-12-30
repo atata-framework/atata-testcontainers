@@ -19,12 +19,14 @@ The package targets .NET 8.0 and .NET Framework 4.6.2.
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Atata" Version="4.0.0" />
+    <PackageReference Include="Atata" Version="4.1.0" />
     <!-- Temporarily added Microsoft.Bcl.Cryptography for fix of vulnerable transient Microsoft.Bcl.Cryptography v10.0.10. -->
     <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageReference Include="PolySharp" Version="1.16.0" PrivateAssets="all" />
     <!-- Temporarily added SSH.NET for fix of vulnerable transient Microsoft.Bcl.Cryptography v10.0.10. -->
     <PackageReference Include="SSH.NET" Version="2026.0.1" />
+    <!-- Temporarily added System.Threading.Tasks.Extensions for net462 to resolve version conflict. -->
+    <PackageReference Include="System.Threading.Tasks.Extensions" Version="4.6.3" Condition="'$(TargetFramework)' == 'net462'" />
     <PackageReference Include="Testcontainers" Version="4.17.0" />
   </ItemGroup>
 

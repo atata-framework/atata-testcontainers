@@ -10,9 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add package references SSH.NET v2026.0.1 and Microsoft.Bcl.Cryptography v10.0.16 to fix vulnerable transient Microsoft.Bcl.Cryptography v10.0.10.
+- Add package references System.Threading.Tasks.Extensions v4.6.3 for target .NET Framework 4.6.2 to resolve version conflict.
 
 ### Changed
 
+- Upgrade Atata package reference to v4.1.0.
 - Upgrade Testcontainers package reference to v4.17.0.
 
 ## 4.0.0 - 2026-09-07
