@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## 4.1.0 - 2027-01-01
+
 ### Added
 
 - Add package references SSH.NET v2026.0.1 and Microsoft.Bcl.Cryptography v10.0.16 to fix vulnerable transient Microsoft.Bcl.Cryptography v10.0.10.
@@ -34,4 +36,5 @@ Initial version release.
 - Add `ContainerSessionAtataSessionsBuilderExtensions` class.
 - Add `ContainerLogsSaveConfiguration` class.
 
-[Unreleased]: https://github.com/atata-framework/atata-testcontainers/compare/v4.0.0...HEAD
+[Unreleased]: https://github.com/atata-framework/atata-testcontainers/compare/v4.1.0...HEAD
+[4.1.0]: https://github.com/atata-framework/atata-testcontainers/compare/v4.0.0...v4.1.0
