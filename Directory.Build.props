@@ -7,7 +7,7 @@
     <Authors>Yevhenii Shunevych</Authors>
     <Company>Yevhenii Shunevych</Company>
     <Product>Atata Framework</Product>
-    <Copyright>© 2016-2026 Yevhenii Shunevych</Copyright>
+    <Copyright>© 2016-2027 Yevhenii Shunevych</Copyright>
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
     <AnalysisLevel>10.0-Recommended</AnalysisLevel>
